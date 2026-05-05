@@ -1,0 +1,8 @@
+.micronaut/
+.claude/
+.gradle/
+build/
+.idea/
+*.iml
+.DS_Store
+out/

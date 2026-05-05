@@ -1,0 +1,12 @@
+package com.example.dogs.service;
+
+public class InvalidReferenceException extends RuntimeException {
+    private final String field;
+
+    public InvalidReferenceException(String field, String message) {
+        super(message);
+        this.field = field;
+    }
+
+    public String getField() { return field; }
+}
